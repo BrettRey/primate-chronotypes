@@ -2,7 +2,7 @@
 
 An early research project on how consistently individual nonhuman primates differ in the timing of sleep and activity across days and settings.
 
-Two related methods papers were sent to journals on 24 November 2026. “How the choice of sleep endpoint changes estimates of individual variation in primates” was submitted to *Primates*. “Individual variation and forecast accuracy in titi monkey activity onset and olive baboon sleep timing” was sent to *Animal Behavior and Cognition*; acknowledgment is pending. The [endpoint-paper reproduction snapshot](https://github.com/BrettRey/primate-chronotypes/archive/d876cee9e3135cce0d695e1008a66afff1acddf5.zip) and [forecasting-paper reproduction snapshot](https://github.com/BrettRey/primate-chronotypes/archive/ee691da7a916711c82f7a4dd5d81d68560172ccc.zip) preserve the respective submission analyses and figures.
+The two methods papers use the same archives for different questions. “How the choice of sleep endpoint changes estimates of individual variation in primates” was submitted to *Primates* on 24 November 2026. A separate [discussion draft](notes/paper-draft.md) asks how much individual variation improves forecasts of titi monkey activity onset and olive baboon sleep timing. The [endpoint-paper reproduction snapshot](https://github.com/BrettRey/primate-chronotypes/archive/d876cee9e3135cce0d695e1008a66afff1acddf5.zip) and [forecasting-paper reproduction snapshot](https://github.com/BrettRey/primate-chronotypes/archive/ee691da7a916711c82f7a4dd5d81d68560172ccc.zip) preserve the respective submission analyses and figures.
 
 See [AGENTS.md](AGENTS.md) for contributor guidance. Its workspace links apply to the parent portfolio checkout.
 
